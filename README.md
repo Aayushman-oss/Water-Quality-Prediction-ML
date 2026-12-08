@@ -1,5 +1,16 @@
 # Water Quality Prediction and Analysis
 
+---
+### Student Information:
+---
+**Name of Student:** AAYUSHMAN RAJEEV VERMA
+
+**AICTE Student ID:** STU688b856f3cd331753974127
+
+**College Name:** B. K. Birla College, Kalyan
+
+---
+
 **VOIS AICTE Batch 2 (2026–2027) – Machine Learning Project**
 
 A machine learning project that predicts whether a water sample is **potable (1)** or **non-potable (0)** from nine water-quality measurements. The complete workflow (data examination, cleaning, EDA, modelling, tuning, evaluation, feature importance and sample prediction) is in a single Jupyter Notebook.
